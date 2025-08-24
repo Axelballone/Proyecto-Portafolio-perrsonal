@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Blog Personal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;600&display=swap" rel="stylesheet">
+     <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+     <link rel="stylesheet" href="style.css">
+    
+ 
+</head>
+<body>
+    <section id="start">
+        <div class="starBox">
+             <canvas id="bgCanvas"></canvas>
+            <!-- … dentro de .starBox -->
+                <nav class="starBox-nav navbar">
+  <ul class="starBox-nav-ul">
+    <li class="starBox-nav-ul-li">
+  <button id="theme-toggle" class="theme-toggle">
+    <i class="fa-solid fa-moon"></i>
+  </button>
+</li>
+    <li class="starBox-nav-ul-li"><a id="btn-sobre-mi" href="#about-me">Sobre Mi</a></li>
+    <li class="starBox-nav-ul-li"><a id="btn-contacto" href="#Contacto">Contacto</a></li>
+    <li class="starBox-nav-ul-li"><a id="btn-portafolio" href="#portafolio">Portafolio</a></li>
+  </ul>
+
+  <!-- Botón de tema -->
+  
+</nav>
+            <div class="starBox-info">  
+                <img class="starBox-info-imageBox" src="./imagen/fotoaxel.jpg" alt="">
+           <h3 class="starBox-info-name">Axel <strong>Ballone</strong></h3>
+            <h4 id="typewriter" class="starBox-info-grado"></h4>
+            <span class="starBox-info-oficio">&lt; Full-Stack Developer&gt;</span>
+
+            <a href="https://wa.me/542236006219" class="boton">
+                    ¡Hablemos!
+            </a>
+            </div>
+        </div>
+    </section>
+    <section id="about-me" class="hidden">
+        <div class="about-me">
+                <h2 class="about-me-title">SOBRE MÍ</h2>
+                <P class="about-me-descripcion">Entusiasta programador Jr. con experiencia en desarrollo web, apasionado por la tecnología y en constante búsqueda de nuevos conocimientos. Destaco por mi capacidad para aprender rápidamente y adaptarme a nuevas tendencias y herramientas. Estoy motivado por la oportunidad de crecer en el campo de la informática, contribuyendo con soluciones innovadoras y efectivas. Mi objetivo es seguir expandiendo mis habilidades técnicas mientras aporto valor a proyectos y equipos dinámicos.</P>
+        </div>
+
+    </section>
+    <section id="portafolio"class="hidden " >
+        <div id="particles-js"></div>
+    <div class="portafolio-box">
+        <div class="portafolio-box-title">
+            <h2 class="portafolio-box-titles-portafolio">PORTAFOLIO</h2>
+            <h3 class="portafolio-box-titles-jobs">MIS ULTIMOS TRABAJOS</h3>
+        </div>
+        <div class="portafolio-box-images">
+            <div class="portafolio-box-images-imageBox">    
+            <img class="portafolio-box-images-images" src="./imagen/P1.png" alt="">
+            <div class="overlay">
+                <div >
+                <h4>Proyecto 1</h4>
+                <p>Blog De Notas(To Do)</p>
+                  <a href="./proyecto 1 notas/index.html" target="_blank" rel="noopener noreferrer" class="boton-proyecto">
+                         IR A PAGINA
+                    </a>
+                
+            </div>
+        </div>
+    </div>  
+        <div class="portafolio-box-images-imageBox">
+         <img class="portafolio-box-images-images" src="./imagen/P2.png" alt="">
+         <div class="overlay"> 
+            <div >
+                <h4>Proyecto 2</h4>
+                <p>Desarrollo De Pagina Web 2</p>
+                <button class="boton-proyecto">IR A PAGINA</button>
+            </div> 
+         </div>
+        </div>  
+            <div class="portafolio-box-images-imageBox">
+            <img class="portafolio-box-images-images" src="./imagen/P3.png" alt="">
+            <div class="overlay"> 
+                <div >
+                    <h4>Proyecto 3</h4>
+                    <p>Desarrollo De Pagina Web 3</p>
+                    <button class="boton-proyecto">IR A PAGINA</button>
+                </div>  
+        </div>
+    </div>
+    </section>
+    <section id="Contacto">
+        <div class="Contacto-Box">
+            <div class="Contacto-Box-title-box">
+                <h2 class="Contacto-Box-title-box-title">Contacto</h2>
+                <h3 class="Contacto-Box-title-box-subtitle">ESCRIBIME Y TRABAJEMOS JUNTOS</h3>
+            </div>
+            <div class="Contacto-Box-formBox">
+                 <form id="formulario">
+                    <div class="Contacto-Box-formBox-firstRow">
+                        <input type="text"  name="nombre" placeholder="Nombre" required >
+                        <input type="text" name="correo" placeholder="Correo" required />
+                        <input type="text"name="asunto" placeholder="Asunto" required />
+                        <button class="boton"  type="button" onclick="enviarWhatsApp()">Enviar</button>
+                    </div>
+                   
+                </form>
+                
+            </div>
+        </div>
+
+    </section>
+    <footer>
+        <div class="footerBox">
+            <div class="footerBox-titleBox">
+            <h2 class="footerBox-titleBox-Title"><strong> Ballone</strong> Axel</h2>
+            <h3 class="footerBox-titleBox-subtitle">Programador Jr</h3>
+        </div>
+        <div class="footerBox-iconsBox">
+            <a href="">
+            <i class="fa-brands fa-facebook-f footerBox-iconsBox-icon"></i>
+        </a>
+        <a href="">
+            <i class="fa-brands fa-github footerBox-iconsBox-icon"></i>
+        </a>
+        </div>
+        </div>
+    </footer>
+     <!-- Particles.js -->
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+   <script src="main.js"></script>
+   
+
+
+
+
+
+</body>
+</html>

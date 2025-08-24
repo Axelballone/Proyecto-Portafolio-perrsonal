@@ -1,0 +1,850 @@
+
+
+INDEX.HTML:<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Blog Personal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;600&display=swap" rel="stylesheet">
+     <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+     <link rel="stylesheet" href="style.css">
+    
+ 
+</head>
+<body>
+    <section id="start">
+        <div class="starBox">
+             <canvas id="bgCanvas"></canvas>
+            <!-- … dentro de .starBox -->
+                <nav class="starBox-nav navbar">
+  <ul class="starBox-nav-ul">
+    <li class="starBox-nav-ul-li">
+  <button id="theme-toggle" class="theme-toggle">
+    <i class="fa-solid fa-moon"></i>
+  </button>
+</li>
+    <li class="starBox-nav-ul-li"><a id="btn-sobre-mi" href="#about-me">Sobre Mi</a></li>
+    <li class="starBox-nav-ul-li"><a id="btn-contacto" href="#Contacto">Contacto</a></li>
+    <li class="starBox-nav-ul-li"><a id="btn-portafolio" href="#portafolio">Portafolio</a></li>
+  </ul>
+
+  <!-- Botón de tema -->
+  
+</nav>
+            <div class="starBox-info">  
+                <img class="starBox-info-imageBox" src="./imagen/fotoaxel.jpg" alt="">
+           <h3 class="starBox-info-name">Axel <strong>Ballone</strong></h3>
+            <h4 id="typewriter" class="starBox-info-grado"></h4>
+            <span class="starBox-info-oficio">&lt; Full-Stack Developer&gt;</span>
+
+            <a href="https://wa.me/542236006219" class="boton">
+                    ¡Hablemos!
+            </a>
+            </div>
+        </div>
+    </section>
+    <section id="about-me" class="hidden">
+        <div class="about-me">
+                <h2 class="about-me-title">SOBRE MÍ</h2>
+                <P class="about-me-descripcion">Entusiasta programador Jr. con experiencia en desarrollo web, apasionado por la tecnología y en constante búsqueda de nuevos conocimientos. Destaco por mi capacidad para aprender rápidamente y adaptarme a nuevas tendencias y herramientas. Estoy motivado por la oportunidad de crecer en el campo de la informática, contribuyendo con soluciones innovadoras y efectivas. Mi objetivo es seguir expandiendo mis habilidades técnicas mientras aporto valor a proyectos y equipos dinámicos.</P>
+        </div>
+
+    </section>
+    <section id="portafolio"class="hidden " >
+        <div id="particles-js"></div>
+    <div class="portafolio-box">
+        <div class="portafolio-box-title">
+            <h2 class="portafolio-box-titles-portafolio">PORTAFOLIO</h2>
+            <h3 class="portafolio-box-titles-jobs">MIS ULTIMOS TRABAJOS</h3>
+        </div>
+        <div class="portafolio-box-images">
+            <div class="portafolio-box-images-imageBox">    
+            <img class="portafolio-box-images-images" src="./imagen/P1.png" alt="">
+            <div class="overlay">
+                <div >
+                <h4>Proyecto 1</h4>
+                <p>Blog De Notas(To Do)</p>
+                  <a href="./proyecto 1 notas/index.html" target="_blank" rel="noopener noreferrer" class="boton-proyecto">
+                         IR A PAGINA
+                    </a>
+                
+            </div>
+        </div>
+    </div>  
+        <div class="portafolio-box-images-imageBox">
+         <img class="portafolio-box-images-images" src="./imagen/P2.png" alt="">
+         <div class="overlay"> 
+            <div >
+                <h4>Proyecto 2</h4>
+                <p>Desarrollo De Pagina Web 2</p>
+                <button class="boton-proyecto">IR A PAGINA</button>
+            </div> 
+         </div>
+        </div>  
+            <div class="portafolio-box-images-imageBox">
+            <img class="portafolio-box-images-images" src="./imagen/P3.png" alt="">
+            <div class="overlay"> 
+                <div >
+                    <h4>Proyecto 3</h4>
+                    <p>Desarrollo De Pagina Web 3</p>
+                    <button class="boton-proyecto">IR A PAGINA</button>
+                </div>  
+        </div>
+    </div>
+    </section>
+    <section id="Contacto">
+        <div class="Contacto-Box">
+            <div class="Contacto-Box-title-box">
+                <h2 class="Contacto-Box-title-box-title">Contacto</h2>
+                <h3 class="Contacto-Box-title-box-subtitle">ESCRIBIME Y TRABAJEMOS JUNTOS</h3>
+            </div>
+            <div class="Contacto-Box-formBox">
+                 <form id="formulario">
+                    <div class="Contacto-Box-formBox-firstRow">
+                        <input type="text"  name="nombre" placeholder="Nombre" required >
+                        <input type="text" name="correo" placeholder="Correo" required />
+                        <input type="text"name="asunto" placeholder="Asunto" required />
+                        <button class="boton"  type="button" onclick="enviarWhatsApp()">Enviar</button>
+                    </div>
+                   
+                </form>
+                
+            </div>
+        </div>
+
+    </section>
+    <footer>
+        <div class="footerBox">
+            <div class="footerBox-titleBox">
+            <h2 class="footerBox-titleBox-Title"><strong> Ballone</strong> Axel</h2>
+            <h3 class="footerBox-titleBox-subtitle">Programador Jr</h3>
+        </div>
+        <div class="footerBox-iconsBox">
+            <a href="">
+            <i class="fa-brands fa-facebook-f footerBox-iconsBox-icon"></i>
+        </a>
+        <a href="">
+            <i class="fa-brands fa-github footerBox-iconsBox-icon"></i>
+        </a>
+        </div>
+        </div>
+    </footer>
+     <!-- Particles.js -->
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+   <script src="main.js"></script>
+   
+
+
+
+
+
+</body>
+</html>
+
+MAIN.JS:// === Función para enviar mensaje a WhatsApp ===
+function enviarWhatsApp() {
+  // Tomamos valores de los inputs
+  const nombre = document.querySelector('input[name=nombre]').value;
+  const correo = document.querySelector('input[name=correo]').value;
+  const asunto = document.querySelector('input[name=asunto]').value;
+
+  // Este textarea es opcional: si no existe, enviamos cadena vacía
+  const mensaje = document.querySelector('textarea[name=mensaje]')
+    ? document.querySelector('textarea[name=mensaje]').value
+    : "";
+
+  // Texto formateado para WhatsApp (usa %0A como salto de línea)
+  const texto = `Hola, soy ${nombre}%0AEmail: ${correo}%0AAsunto: ${asunto}%0AMensaje: ${mensaje}`;
+
+  // 👉 Cambia por tu número real con código de país
+  const numero = '5492236006819';
+
+  // Abrimos WhatsApp en pestaña nueva
+  const url = `https://wa.me/${numero}?text=${texto}`;
+  window.open(url, '_blank');
+}
+
+// === Efecto máquina de escribir (typewriter) ===
+const typewriterElement = document.getElementById("typewriter"); // <h4 id="typewriter">
+const text = "Tecnico Programador  | Full Stack Developer";       // texto a escribir
+let index = 0;                                                   // índice actual
+
+function typeWriter() {                     // función recursiva
+  if (index < text.length) {                // si aún faltan letras
+    typewriterElement.innerHTML += text.charAt(index); // agrega 1 letra
+    index++;                                // avanza índice
+    setTimeout(typeWriter, 100);            // espera 100ms y repite
+  }
+}
+document.addEventListener("DOMContentLoaded", typeWriter); // inicia al cargar
+
+// === Scroll Reveal (muestra .hidden al hacer scroll) ===
+const hiddenElements = document.querySelectorAll(".hidden"); // nodos a revelar
+
+function revealOnScroll() {                             // chequeo en scroll
+  const triggerBottom = window.innerHeight * 0.8;       // umbral 80% altura
+
+  hiddenElements.forEach((el) => {
+    const boxTop = el.getBoundingClientRect().top;      // top relativo a viewport
+    if (boxTop < triggerBottom) {                       // si cruzó el umbral
+      el.classList.add("show");                         // animo a visible
+    }
+  });
+}
+window.addEventListener("scroll", revealOnScroll);      // escucha scroll
+window.addEventListener("DOMContentLoaded", revealOnScroll); // primer pase
+
+// === THREE.JS — Fondo de partículas SOLO del header (.starBox) ===
+
+// 1) Referencias DOM necesarias
+const canvas = document.getElementById("bgCanvas");     // canvas de fondo
+const hero = document.querySelector(".starBox");        // contenedor del header
+
+// 2) Crear escena, cámara y renderer
+const scene = new THREE.Scene();                        // escena vacía
+const camera = new THREE.PerspectiveCamera(            // cámara perspectiva
+  75,                                                  // fov
+  hero.clientWidth / hero.clientHeight,                // relación aspecto = tamaño del hero
+  0.1,                                                 // plano cercano
+  1000                                                 // plano lejano
+);
+camera.position.z = 5;                                  // alejo la cámara
+
+const renderer = new THREE.WebGLRenderer({             // renderer WebGL
+  canvas: canvas,                                      // usa nuestro canvas
+  alpha: true                                          // fondo transparente
+});
+renderer.setPixelRatio(window.devicePixelRatio);       // nitidez en pantallas retina
+
+// 3) Tamaño del renderer ligado al tamaño real del header (no toda la ventana)
+function resizeHeroRenderer() {
+  const w = hero.clientWidth;                           // ancho real del header
+  const h = hero.clientHeight;                          // alto real del header
+  renderer.setSize(w, h);                               // dimensiona el canvas
+  camera.aspect = w / h;                                // actualiza relación de aspecto
+  camera.updateProjectionMatrix();                      // recalcula proyección
+}
+resizeHeroRenderer();                                   // primer dimensionado
+
+// 4) Geometría de puntos (nube de partículas)
+const particlesCount = 5000;                            // cantidad total
+const positions = new Float32Array(particlesCount * 3); // x,y,z por partícula
+for (let i = 0; i < particlesCount * 3; i++) {
+  positions[i] = (Math.random() - 0.5) * 20;           // dispersión en un cubo
+}
+const geometry = new THREE.BufferGeometry();            // malla de buffers
+geometry.setAttribute("position", new THREE.BufferAttribute(positions, 3)); // setea posiciones
+
+// 5) Material de los puntos
+const material = new THREE.PointsMaterial({
+  color: 0x35c8f9,                                      // celeste de tu paleta
+  size: 0.06,                                           // tamaño más notorio
+  transparent: true,                                    // permite opacidad
+  opacity: 0.8                                          // un poco más sólido
+});
+
+// 6) Combino geometría + material en un objeto de puntos
+const particles = new THREE.Points(geometry, material);
+scene.add(particles);                                   // agrego a escena
+
+// 7) Animación del fondo
+function animate() {
+  requestAnimationFrame(animate);                       // loop animación
+  particles.rotation.y += 0.0008;                       // movimiento sutil
+  particles.rotation.x += 0.0005;
+  renderer.render(scene, camera);                       // dibuja frame
+}
+animate();                                              // inicia animación
+
+// 8) Redimensionar cuando cambie el layout/ventana
+window.addEventListener("resize", resizeHeroRenderer);  // recalcula tamaños
+
+// === particles.js — Fondo interactivo del PORTAFOLIO ===
+particlesJS("particles-js", {
+  "particles": {
+    "number": { "value": 700 },                 // muchas partículas para efecto fuerte
+    "color": { "value": "#00b7ff" },            // celeste
+    "shape": { "type": "circle" },
+    "opacity": { "value": 0.7, "random": true },
+    "size": { "value": 4, "random": true },
+    "line_linked": {
+      "enable": true,
+      "distance": 150,
+      "color": "#00b7ff",
+      "opacity": 0.4,
+      "width": 1
+    },
+    "move": {
+      "enable": true,
+      "speed": 3,
+      "direction": "none",
+      "out_mode": "out"
+    }
+  },
+  "interactivity": {
+    "detect_on": "window",                      // 👈 ahora escucha el mouse en toda la ventana
+    "events": {
+      "onhover": { "enable": true, "mode": "repulse" }, // aleja partículas al pasar
+   
+    },
+    "modes": {
+      "repulse": { "distance": 120 },                   // un poco más notorio
+      "push": { "particles_nb": 4 }
+    }
+  },
+  "retina_detect": true
+});
+
+// === Navegación con scroll suave (aseguramos que el DOM exista) ===
+document.addEventListener("DOMContentLoaded", () => {
+  // Sobre mí → scroll a la sección
+  document.getElementById("btn-sobre-mi")?.addEventListener("click", (e) => {
+    e.preventDefault();
+    document.getElementById("about-me")?.scrollIntoView({ behavior: "smooth" });
+  });
+
+  // Contacto → scroll a la sección
+  document.getElementById("btn-contacto")?.addEventListener("click", (e) => {
+    e.preventDefault();
+    document.getElementById("Contacto")?.scrollIntoView({ behavior: "smooth" });
+  });
+
+  // Portafolio → scroll a la sección
+  document.getElementById("btn-portafolio")?.addEventListener("click", (e) => {
+    e.preventDefault();
+    document.getElementById("portafolio")?.scrollIntoView({ behavior: "smooth" });
+  });
+});
+document.addEventListener("DOMContentLoaded", () => {
+  const toggleBtn = document.getElementById("theme-toggle");
+  const icon = toggleBtn.querySelector("i");
+
+  let dark = false;
+
+  toggleBtn.addEventListener("click", () => {
+    dark = !dark;
+    document.body.classList.toggle("dark-mode", dark);
+
+    // Cambiar ícono
+    if (dark) {
+      icon.classList.remove("fa-moon");
+      icon.classList.add("fa-sun");
+    } else {
+      icon.classList.remove("fa-sun");
+      icon.classList.add("fa-moon");
+    }
+
+    // Cambiar color partículas Three.js
+    particles.material.color.set(dark ? 0xffffff : 0x35c8f9);
+
+    // Cambiar color partículas.js (portafolio)
+    pJSDom[0].pJS.particles.color.value = dark ? "#ffffff" : "#00b7ff";
+    pJSDom[0].pJS.particles.line_linked.color = dark ? "#ffffff" : "#00b7ff";
+    pJSDom[0].pJS.fn.particlesRefresh();
+  });
+});
+**********************************************************************************************
+
+STYLE.JS:
+
+body{
+    margin:0;
+    
+}
+.starBox{
+    font-family: 'Prompt', sans-serif;
+    height: 70vh;
+    width: 100%;
+    background:rgba(0, 0, 0, 0.3) ;
+    position: relative;
+   
+
+   
+}
+#bgCanvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1; /* detrás del contenido */
+}
+/*
+.starBox:after{
+    content: '';
+    position: absolute;
+    background-image: url(./imagen/programando.jpg);
+    background-size: cover;
+    top: 0; 
+    left: 0 ;
+    right: 0;
+    bottom: 0;
+    z-index: -1;
+    filter: brightness(50%);
+
+}
+*/
+
+
+.starBox-nav,
+.starBox-info{
+display: flex;
+}
+.starBox-nav{
+    height: 10vh;
+    align-items: center;
+    justify-content: flex-end;
+
+
+}
+.starBox-nav-ul{
+    list-style-type: none;
+    display: flex;
+    font-family: 'Prompt', sans-serif;
+    justify-content: space-around;
+    width: 30%;
+   
+}
+.starBox-nav-ul-li a {
+  text-decoration: none;   /* sin subrayado */
+  color: #fff;             /* blanco por defecto */
+  font-weight: 800;
+  transition: color .3s ease;
+  cursor: pointer;
+}
+.starBox-nav-ul-li a:hover { color:#35c8f9; }
+.starBox-nav-ul-li a:visited { color: #fff; }
+    
+
+
+.starBox-info{
+    height: 60vh;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+    /*starbox-info-imageBox*/
+    .starBox-info-imageBox{
+        width: 150px;
+        height: 150px;
+        overflow: hidden;
+        border-radius: 85px;
+        -webkit-box-shadow:4px 6px 5px 0px rgba(18, 17, 68, 0.479);
+        -moz-box-shadow: 4px 6px 5 0 rgba(18, 17, 68, 0.479);
+        box-shadow: 4px 6px 5px 0px rgba(18, 17, 68, 0.479);
+    }/* no nos hace falta a nosotros
+.starBox-info-image{
+    margin: 70px 0 0 -37px;
+}
+*/
+.starBox-info-name,
+.starBox-info-grado,/*starBox-info-carer*/
+.starBox-info-oficio,/**/
+.footerBox-titleBox-Title,
+.footerBox-titleBox-subtitle
+
+{
+     color: #fff
+}
+
+
+.starBox-info-name,
+.footerBox-titleBox-Title{
+margin-bottom: 0;
+font-weight: 400;
+font-size: 24px;
+}
+
+.starBox-info-grado,
+.footerBox-titleBox-subtitle
+{
+    margin: 5px 0 5px 0;
+    font-size: 18px;
+    font-weight: 400px;
+
+}
+
+.starBox-info-oficio{ 
+    font-size: 18px;
+    border: 3px solid #fff;
+    width: 340px;
+    margin: 28px 8px 20px 0px;
+    height: 51px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+    font-weight: bold; 
+    font-size: 24px;    
+
+}
+.boton,
+.Contacto-Box-formBox-secondtRow-button{
+    border-radius: 20px;
+    border: none;
+    width: 216px;
+    height: 51px;
+    background: #35c8f9;
+    color: #fff;
+    font-size: 22px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: 'Prompt', sans-serif;
+    text-align: center;
+}
+/*about-me section*/
+.about-me{
+     display: flex ; 
+     flex-direction:column;
+     justify-content: center;
+     align-items : center;
+     background-color: #35c8f9;
+     height: 30vh;
+     font-family: 'Prompt', sans-serif;
+     
+     
+
+}
+.about-me-title{
+    margin: 0;
+    font-size: 24px;
+    color: #fff;
+
+}
+.about-me-descripcion{
+    color: #fff ;
+    text-align: center;
+    padding: 0% 10% 0% 10%;
+    font-size: 18px;   
+
+ 
+}
+/*portadolio section*/
+#portafolio {
+  position: relative;
+  overflow: hidden;
+  padding: 50px 0;
+  background: #ffffff; /* fondo base */
+}
+
+#portafolio::before {
+  content: "";
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(0,183,255,0.3) 10%, transparent 40%) repeat;
+  background-size: 200px 200px;
+  animation: moveBubbles 20s linear infinite;
+  top: -50%;
+  left: -50%;
+  z-index: 0;
+}
+
+@keyframes moveBubbles {
+  0% { transform: translate(0, 0); }
+  100% { transform: translate(200px, 200px); }
+}
+
+#portafolio * {
+  position: relative;
+  z-index: 1;
+}
+
+.portafolio-box-title{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Prompt', sans-serif;
+
+
+}
+.portafolio-box-titles-portafolio{
+   font-size: 24px;
+    color: #35c8f9;
+    font-weight: 600;
+    margin: 5% 0% 0% 0%;
+
+
+
+}
+.portafolio-box-titles-jobs{
+    color: #9b9b9b;
+    font-size: 18px;
+    margin-top: 8px;
+
+}
+.portafolio-box-images{
+    display: flex;
+    justify-content: space-between;
+    padding:0% 10% 0% 10% ;
+
+}
+.portafolio-box-images-images{
+    position:relative;
+    float: left;
+    width: 380px;
+    height: 300px;
+    cursor: pointer;
+
+}
+.portafolio-box-images-imageBox{
+    position: relative;
+    font-family: 'Prompt', sans-serif;
+    position: relative;
+    color: #fff;
+}
+.portafolio-box-images-imageBox:hover .overlay{
+    opacity: 1;
+
+
+}
+.overlay{
+    position: absolute;
+    display: flex;
+    text-align: center;
+    align-items: center ;
+    justify-content: center;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: 0.3s ease;
+    background-color: #35c8f9;
+}
+.overlay >div>h4,
+.overlay >div>p  {
+    font-size: 24px
+
+} 
+.overlay >div>button{
+    font-family: 'Prompt', sans-serif;
+    font-size: 18px;
+    color: #fff;
+    cursor: pointer;
+    background-color: transparent ;
+    border: 2px solid #fff;
+    border-radius: 20px;
+   width: 100%;
+    height: 100%;
+    
+
+
+}
+/*cointacto sumbit*/
+.Contacto-Box{
+    margin-top: 8%;
+    background-color: #455a64  ;
+    padding-bottom: 5%;
+    padding-top: 5%;
+}
+.Contacto-Box-title-box{
+    font-family: 'Prompt', sans-serif;
+    text-align: center;
+    margin-bottom: 3%;
+}
+.Contacto-Box-title-box-title{
+    color: #35c8f9;
+
+}
+.Contacto-Box-title-box-subtitle{
+    color: #fff;
+
+}
+.Contacto-Box-formBox-firstRow,
+.Contacto-Box-formBox-secondtRow{
+    display: flex;
+    align-items: center;
+}
+    
+.Contacto-Box-formBox-firstRow{
+    justify-content: space-around;
+    padding: 0% 10% 0% 10%;
+    margin-bottom: 3%;
+
+}
+.Contacto-Box-formBox-secondtRow{
+   flex-direction:  column; 
+   
+
+}
+.Contacto-Box-formBox-secondtRow-button{
+    margin-top: 3%;
+}
+.Contacto-Box-formBox-firstRow >input,
+.contacBox-formBox-secondRow-input{
+    background-color: transparent;
+    border: none;
+    border-bottom: 2px solid  #455a64;
+    color: #fff;
+    font-family: 'Prompt', sans-serif; 
+    font-size: 18px;
+    transition: 0.5s;
+
+}
+.Contacto-Box-formBox-firstRow >input:focus,
+.contacBox-formBox-secondRow-input:focus{
+    outline: none;
+    border-bottom-color :#35c8f9
+}
+
+.Contacto-Box-formBox-firstRow >input::placeholder,
+.contacBox-formBox-secondRow-input::placeholder{
+    color: #fff;
+}
+
+/*footer*/
+footer{
+background-color: #37474f;
+padding: 3% 0% 3% 0%;  
+font-family: 'Prompt', sans-serif; 
+
+}
+.footerBox{ 
+    text-align: center;
+
+}
+.footerBox-iconsBox-icon{
+    color: #fff;
+    font-size: 24px;
+}
+
+
+
+.boton-proyecto {
+    font-family: 'Prompt', sans-serif;
+    font-size: 18px;
+    color: #fff;
+    cursor: pointer;
+    background-color: #35c8f9;   /* azul como el botón principal */
+    border: none;
+    border-radius: 20px;
+    width: 200px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+.boton-proyecto:hover {
+    background-color: #1a9ac4; /* efecto hover */
+    transform: scale(1.05);
+}
+
+.hidden {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease-out;
+}
+
+.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+#portafolio {
+  position: relative;
+  min-height: 500px;
+  overflow: hidden;
+  padding: 50px 0;
+}
+
+#particles-js {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  z-index: 0;
+}
+
+.portafolio-content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  color: white; /* O el color que quieras para que resalte */
+}
+
+.proyectos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+.proyecto {
+  background: rgba(255,255,255,0.1);
+  padding: 20px;
+  border-radius: 10px;
+  color: #fff;
+}
+
+
+/*boton modo oscuro*/
+/* --- Botón tema --- */
+.theme-toggle {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 20px;
+  color: #fff;
+  margin-right: 20px;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.theme-toggle:hover {
+  transform: scale(1.2);
+  color: #35c8f9;
+}
+
+/* --- Modo oscuro global --- */
+body.dark-mode {
+  background-color: #121212;
+  color: #eaeaea;
+}
+
+body.dark-mode .starBox-info-name,
+body.dark-mode .starBox-info-grado,
+body.dark-mode .starBox-info-oficio,
+body.dark-mode .footerBox-titleBox-Title,
+body.dark-mode .footerBox-titleBox-subtitle {
+  color: #eaeaea;
+}
+
+body.dark-mode #portafolio {
+  background: #1e1e1e;
+}
+
+body.dark-mode .portafolio-box-titles-portafolio {
+  color: #35c8f9;
+}
+
+body.dark-mode .portafolio-box-titles-jobs {
+  color: #cccccc;
+}
+
+body.dark-mode .Contacto-Box {
+  background-color: #222;
+}
+
+body.dark-mode footer {
+  background-color: #111;
+}
+
+body.dark-mode .boton,
+body.dark-mode .boton-proyecto {
+  background: #444;
+  color: #35c8f9;
+}
+
+body.dark-mode .overlay {
+  background-color: #444;
+}
